@@ -1,0 +1,108 @@
+:root {
+ --primary-beetroot: rgba(140, 34, 100, 1);
+}
+:root {
+ --primary-aubergine: rgba(33, 5, 51, 1);
+}
+:root {
+ --primary-cavolo: rgba(5, 46, 20, 1);
+}
+:root {
+ --primary-sun: rgba(255, 202, 54, 1);
+}
+:root {
+ --primary-sky: rgba(190, 220, 230, 1);
+}
+:root {
+ --primary-brown: rgba(200, 107, 107, 1);
+}
+:root {
+ --primary-pink: rgba(220, 95, 172, 1);
+}
+
+
+
+:root {
+ --primary-magenta: rgba(140, 34, 100, 1);
+}
+:root {
+ --primary-cyan120: rgba(0, 45, 45, 1);
+}
+:root {
+ --primary-cyan: rgba(0, 68, 68, 1);
+}
+:root {
+ --primary-cyan60: rgba(0, 111, 103, 1);
+}
+:root {
+ --primary-cyan40: rgba(0, 193, 183, 1);
+}
+:root {
+ --primary-cyan20: rgba(0, 224, 207, 1);
+}
+
+
+
+:root {
+ --primary-red: rgba(229, 65, 0, 1);
+}
+:root {
+ --primary-orange: rgba(244, 116, 0, 1);
+}
+:root {
+ --primary-orange80: rgba(255, 147, 30, 1);
+}
+:root {
+ --primary-yellow: rgba(255, 202, 54, 1);
+}
+:root {
+ --primary-yellow60: rgba(255, 214, 100, 1);
+}
+:root {
+ --primary-greenblue: rgba(0, 68, 68, 1);
+}
+
+
+:root {
+ --primary-rose: rgba(250, 200, 215, 1);
+}
+:root {
+ --primary-blue: rgba(190, 219, 227, 1);
+}
+:root {
+ --primary-green: rgba(56, 165, 100, 1);
+}
+
+
+:root {
+ --primary-grey: rgba(238, 225, 213, 1);
+}
+:root {
+ --primary-grey60: rgba(250, 241, 234, 1);
+}
+:root {
+ --primary-grey20: rgba(253, 247, 245, 1);
+}
+
+
+
+
+:root {
+ --primary-beetroot-text: rgba(110, 28, 24, 1);
+}
+:root {
+ --primary-beetroot-mark: rgba(153, 0, 30, 1);
+}
+
+
+
+
+:root {
+ --primary-black-beetroot: rgba(55, 0, 12, 1);
+}
+:root {
+ --primary-black: rgba(5, 5, 15, 1);
+}
+:root {
+ --primary-white: rgba(255, 255, 255, 1);
+}
