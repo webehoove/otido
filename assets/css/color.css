@@ -1,23 +1,8 @@
 :root {
- --primary-beetroot: rgba(140, 34, 100, 1);
-}
-:root {
- --primary-aubergine: rgba(33, 5, 51, 1);
-}
-:root {
- --primary-cavolo: rgba(5, 46, 20, 1);
-}
-:root {
  --primary-sun: rgba(255, 202, 54, 1);
 }
 :root {
- --primary-sky: rgba(190, 220, 230, 1);
-}
-:root {
- --primary-brown: rgba(200, 107, 107, 1);
-}
-:root {
- --primary-pink: rgba(220, 95, 172, 1);
+ --primary-sky: rgba(69, 135, 239, 1);
 }
 
 

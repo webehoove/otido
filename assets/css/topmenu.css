@@ -129,7 +129,7 @@
 }
 .wrapper_menu ul {
 	position: relative;
-	top: 10rem;
+	top: 8rem;
 	padding: 0;
 	margin-right: 0;
 	list-style: none;
@@ -137,7 +137,6 @@
 }
 .wrapper_menu ul li {
 	display: block;
-	font-size: 1.5rem;
 	line-height: 1.2;
 	text-align: center;
 	padding-bottom: 0.65rem;
@@ -148,7 +147,7 @@
 	position: relative;
 	display: inline-block;
 	color: var(--primary-grey60);
-	font-size: 2rem;
+	font-size: 1.5rem;
 	line-height: 1.4;
 	margin: 0;
 	padding: 0;
@@ -156,8 +155,8 @@
 	transition: transform .6s cubic-bezier(0.215, 0.61, 0.355, 1);
 }
 .wrapper_menu .title {
-	font-size: 1.65rem;
-	line-height: 2.2;
+	font-size: 1.75rem;
+	line-height: 2.5;
 	margin: 0;
 	padding: 0;
 }
