@@ -1,0 +1,468 @@
+<!DOCTYPE HTML>
+<html lang="ru-ENG">
+<head>
+<title>OTIDO | Visual Identity | Design System</title>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+<meta name = "description" content = "OTIDO | Visual Identity | Design System" />
+<meta name="robots" content="index, follow">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+<meta http-equiv="Pragma" content="no-cache" />
+<link rel="canonical" href=""/>
+<meta property="og:locale" content="ru_RU"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="OTIDO | Visual Identity | Design System"/>
+<meta property="og:description" content="Second-hand Shop"/>
+<meta property="og:url" content=""/>
+<meta property="og:site_name" content="OTIDO | Visual Identity | Design System" />
+<meta property="og:image" content="imgs/support/og-image.png">
+<meta http-equiv="Expires" content="0" />
+<link rel="stylesheet" href="../assets/css/main.css" />
+<link rel="stylesheet" href="../assets/css/rowmain.css" />
+<link rel="stylesheet" href="../assets/css/xmain.css" />
+<link rel="stylesheet" href="../assets/css/input.css" />
+<link rel="stylesheet" href="../assets/css/topmenu.css" />
+<link rel="stylesheet" href="../assets/css/gallery.css" />
+<link rel="stylesheet" href="../assets/css/menu_font.css" />
+<link rel="stylesheet" href="../assets/css/marquee.css" />
+<link rel="stylesheet" href="../assets/css/text_toggle.css" />
+<link rel="stylesheet" href="../assets/css/color.css" />
+<script src="../assets/js/main.js" defer></script>
+<script src="../assets/js/navbar.js" defer></script>
+<script src="../assets/js/offer.js" defer></script>
+<script src="../assets/js/gallery.js" defer></script>
+<script src="../assets/js/marquee.js" defer></script>
+<noscript>
+<link rel="stylesheet" href="../assets/css/noscript.css" />
+</noscript>
+<link rel="icon" type="image/png" sizes="16x16" href="../imgs/support/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../imgs/support/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="../imgs/support/favicon-64x64.png">
+<link rel="icon" type="image/png" sizes="128x128" href="../imgs/support/favicon-128x128.png">
+<link rel="icon" type="image/png" sizes="256x256" href="../imgs/support/favicon-256x256.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../imgs/support/apple-touch-icon.png">
+<meta name="msapplication-TileImage" content="imgs/support/mstile-144x144.png">
+<link rel="shortcut icon" href="../imgs/support/favicon.ico">
+<style>
+.svg, svg {
+	shape-rendering: geometricPrecision;
+	text-rendering: geometricPrecision;
+}
+.video-mobile, .img-mobile {
+	display: none;
+}
+.video-desktop, .img-desktop {
+	display: block;
+}
+.first-logo, .second-logo {
+	transition: opacity 0s ease-in-out;
+}
+.first-logo {
+	opacity: 1;
+}
+.second-logo {
+	opacity: 0;
+}
+.scroll-down .first-logo {
+	opacity: 0;
+}
+.scroll-down .second-logo {
+	opacity: 1;
+}
+.offer_box {
+	position: relative;
+	width: 100%;
+}
+.offer {
+	position: fixed;
+	display: block;
+	width: 7rem;
+	right: 1rem;
+	bottom: 2rem;
+	z-index: 10;
+	will-change: transform;
+}
+.offer img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+#openModalBtn {
+	cursor: pointer;
+}
+#openModalBtn img {
+	-moz-transition: transform 0.2s ease-in-out;
+	-webkit-transition: transform 0.2s ease-in-out;
+	-ms-transition: transform 0.2s ease-in-out;
+	transition: transform 0.2s ease-in-out;
+	object-fit: cover;
+}
+#openModalBtn:hover img {
+	transform: scale(0.9);
+}
+.illu_mandog {
+	width: 45rem;
+}
+@media (max-width: 768px) {
+.video-mobile, .img-mobile {
+	display: block;
+}
+.video-desktop, .img-desktop {
+	display: none;
+}
+.logo-container {
+	margin-top: 0.1rem;
+}
+.illu_mandog {
+	width: 30rem;
+}
+}
+.image-stack {
+	position: relative;
+}
+.image-stack img {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	object-fit: cover;
+	opacity: 0;
+	animation: showFrame 2s steps(1, end) infinite;
+}
+.image-stack img:nth-child(1) {
+	animation-delay: 0s;
+}
+.image-stack img:nth-child(2) {
+	animation-delay: 0.5s;
+}
+.image-stack img:nth-child(3) {
+	animation-delay: 1s;
+}
+ @keyframes showFrame {
+ 0% {
+ opacity: 1;
+}
+ 25%, 100% {
+ opacity: 0;
+}
+}
+</style>
+<style>
+.promo-modal {
+	position: fixed;
+	background-image: url(../imgs/danyka_offer_bg.jpg);
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: cover;
+	background-color: var(--primary-black-beetroot);
+	inset: 0;
+	margin: auto;
+	height: fit-content;
+	border: none;
+	border-radius: 2rem;
+	padding: 32px 24px 24px;
+	max-width: 420px;
+	aspect-ratio: 1 / 1;
+	width: 90%;
+	color: var(--primary-sun);
+	box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+	text-align: center;
+	overflow: hidden;
+}
+.promo-modal h3.special {
+	font-size: 2.8rem;
+}
+.promo-modal h3 {
+	font-size: 1.5rem;
+}
+.promo-modal::backdrop {
+ background: rgba(0, 0, 0, 0.75);
+ backdrop-filter: blur(3px);
+}
+.close-btn {
+	position: absolute;
+	top: 12px;
+	right: 20px;
+	background: none;
+	border: none;
+	width: 16px;
+	font-size: 32px;
+	line-height: 1;
+	cursor: pointer;
+	color: var(--primary-sun);
+	border: none;
+	box-shadow: none;
+}
+.close-btn:hover {
+	color: var(--primary-sun);
+}
+.action-btn {
+	position: absolute;
+	width: 50%;
+	bottom: 12px;
+	padding: 14px 16px;
+	background: var(--primary-sun);
+	color: var(--primary-beetroot);
+	text-decoration: none;
+	border-radius: 0;
+	font-size: 1.15rem;
+	transform: translate(-50%, -50%);
+}
+.action-btn:hover {
+	background: var(--primary-beetroot);
+	color: var(--primary-sun);
+}
+</style>
+</head><body class="">
+<div id="wrapper"> 
+  
+  <!-- OFFER
+  
+  <section id="offer" class="wrapper style1">
+    <div class="inner">
+      <div class="offer_box">
+        <div id="openModalBtn" class="offer"><img src="imgs/25offer.svg" onContextMenu="return false;" alt="" /></div>
+      </div>
+      <dialog id="promoModal" class="promo-modal">
+        <div id="closeModalBtn" class="close-btn"><img src="imgs/icons/icon_close.svg" onContextMenu="return false;" alt="" /></div>
+        <h3 class="special bd_d" style="line-height:0.9; margin-bottom:1rem;">Наше<br>
+          предложение!</h3>
+        <div style="position:absolute; width:100%; top:50%; left:50%; transform: translate(-50%,-50%);">
+          <div class="image fit" style="margin-bottom:1rem;"><img src="imgs/icons/line_sq_small.svg" onContextMenu="return false;" alt="" /></div>
+          <h3 style="line-height:1.2;">Получите скидку</h3>
+          <h1 class="special_one bd_tx">25%</h1>
+          <h3 style="line-height:1.2;">при оформлении заказа<br>
+            сегодня.</h3>
+        </div>
+        <span class="md_tx"><a href="https://danyka-cafe.github.io/ru/" class="action-btn">Забрать скидку</a></span> </dialog>
+      <script>
+    const modal = document.getElementById('promoModal');
+    const openBtn = document.getElementById('openModalBtn');
+    const closeBtn = document.getElementById('closeModalBtn');
+
+    openBtn.addEventListener('click', () => {
+      modal.showModal();
+    });
+
+    closeBtn.addEventListener('click', () => {
+      modal.close();
+    });
+
+    modal.addEventListener('click', (event) => {
+      if (event.target === modal) {
+        modal.close();
+      }
+    });
+  </script> 
+    </div>
+  </section> --> 
+  
+  <!-- MENU TOP MOB -->
+  
+  <section id="navbar" class="wrapper style2 align-left">
+    <div class="inner offdesk">
+      <div class="row">
+        <div class="col-12 col-12-small">
+          <ul class="topmenu_right">
+            <li><a href="https://webehoove.github.io/otido/contact/"><img src="../imgs/icons/icon_contact.svg" onContextMenu="return false;" alt="" /></a></li>
+          </ul>
+          <div id="logotype_sym"><a href="https://webehoove.github.io/otido/"><img src="../imgs/brand/otido_logotype_eng_wm_null.svg" class="logo" onContextMenu="return false;" alt="" /></a> </div>
+        </div>
+        <div class="menumob col-1 col-12-small">
+          <input type="checkbox" id="active" name="x">
+          <label for="active" id="menubut" class="menu-btn"></label>
+          <label class="close"></label>
+          <div class="wrapper_menu requires-no-scroll">
+            <ul class="md_d">
+              <li class="title"><a href="https://webehoove.github.io/otido/visual-identity/">Visual Identity</a></li>
+              <li class="bd_tx"><a href="https://webehoove.github.io/otido/visual-identity/logotype/">Logotype</a></li>
+              <li class="bd_tx"><a href="https://webehoove.github.io/otido/visual-identity/symbol/">Symbol</a></li>
+              <li class="bd_tx"><a href="https://webehoove.github.io/otido/visual-identity/color/">Color</a></li>
+              <li class="bd_tx"><a href="https://webehoove.github.io/otido/visual-identity/typography/">Typography</a></li>
+              <li class="bd_tx" style="margin-top:1.5rem;"><a href="https://webehoove.github.io/otido/pattern/">Pattern</a></li>
+              <li class="bd_tx"><a href="https://webehoove.github.io/otido/illustrations/">Illustrations</a></li>
+              <li class="title" style="margin-top:1rem;"><a href="https://webehoove.github.io/otido/brand-experience/">Brand Experience</a></li>
+              <li class="bd_tx"><a href="https://webehoove.github.io/otido/brand-experience/outdoor-signs/">Outdoor signs</a></li>
+              <li class="bd_tx"><a href="https://webehoove.github.io/otido/brand-experience/indoor-signs/">Indoor signs</a></li>
+              <li class="bd_tx"><a href="https://webehoove.github.io/otido/brand-experience/social-media/">Social Media</a></li>
+              <li class="bd_tx" style="margin-top:1.5rem;"><a href="https://webehoove.github.io/otido/contact/">Contact</a></li>
+            </ul>
+            <p class="bd_tx t_color_sun" style="opacity:1; font-size:1.25rem; position:absolute; bottom:1rem; left:50%; transform: translate(-50%,-50%); text-align:center;">All content OT<span class="bd_tx_logo">I</span>DO &copy;<script>document.write(Date().split(' ')[3])</script>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- BANNER -->
+  
+  <section class="banner style5 invert align-left orient-center content-align-center image-position-center" style="height:100%;">
+    <div class="content">
+      <div class="row">
+        <div id="hideitlow" class="col-12 off-12-small">
+          <div class="container_logotype_lockup_t">
+            <div class="logotype_lockup_t"><a href="https://webehoove.github.io/otido/"><img src="../imgs/brand/otido_logotype_eng_wm_null.svg" onContextMenu="return false;" alt="" /></a></div>
+          </div>
+        </div>
+        <div id="hideitlow" class="col-12 off-12-small">
+          <ul class="topmenu bd_tx">
+            <li>
+              <div class="dropdown">
+                <div class="dropmenu dropbtn"><a href="https://webehoove.github.io/otido/visual-identity/">Visual Identity</a></div>
+                <div class="dropdown-content"> <a href="https://webehoove.github.io/otido/visual-identity/logotype/">Logotype</a> <a href="https://webehoove.github.io/otido/visual-identity/symbol/">Symbol</a> <a href="https://webehoove.github.io/otido/visual-identity/color/">Color</a> <a href="https://webehoove.github.io/otido/visual-identity/typography/">Typography</a> </div>
+              </div>
+            </li>
+            <li> <a href="https://webehoove.github.io/otido/pattern/" class="hover_underline">Pattern</a> </li>
+            <li> <a href="https://webehoove.github.io/otido/illustrations/" class="hover_underline">Illustrations</a> </li>
+          </ul>
+          <ul class="topmenu_right bd_tx">
+            <div class="dropdown">
+              <div class="dropmenu dropbtn"><a href="https://webehoove.github.io/otido/brand-experience/">Brand Experience</a></div>
+              <div class="dropdown-content"> <a href="https://webehoove.github.io/otido/brand-experience/outdoor-signs/">Outdoor signs</a> <a href="https://webehoove.github.io/otido/brand-experience/indoor-signs/">Indoor signs</a> <a href="https://webehoove.github.io/otido/brand-experience/social-media/">Social Media</a> </div>
+            </div>
+            <li><a href="https://webehoove.github.io/otido/tone_of_voice/" class="hover_underline">Tone of Voice</a></li>
+            <li><a href="https://webehoove.github.io/otido/contact/" class="button medium_b sun_shadow">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div style="position:absolute; width:100%; top:50%; left:50%; transform: translate(-50%,-50%);">
+        <div class="row">
+          <div class="col-12 col-12-small"></div>
+        </div>
+      </div>
+    </div>
+    <div class="image video-mobile">
+      <img src="../imgs/working_on_mob.svg" onContextMenu="return false;" alt="" />
+    </div>
+    <div class="image video-desktop">
+      <img src="../imgs/working_on.svg" onContextMenu="return false;" alt="" />
+    </div>
+  </section>
+  
+  <!-- END -->
+  
+  <section id="contact" class="wrapper style1 invert color_cyan align-left">
+    <div class="inner t_color_sun">
+      <div class="row">
+        <div class="col-12 coll-12-small">
+          <hr>
+        </div>
+        <div class="col-4 col-12-small">
+          <div class="image fit"><img src="../imgs/brand/otido_logotype_eng_oval_null.svg" onContextMenu="return false;" alt="" /></div>
+          <hr class="block2">
+        </div>
+        <div class="col-1 off-12-small"></div>
+        <div class="col-3 col-12-small">
+          <ul class="bottommenu bd_tx">
+            <li class="title rg_tx"><a href="https://webehoove.github.io/otido/visual-identity/" style="color:var(--primary-sun);">Visual Identity</a></li>
+            <li><a class="hover_underline" href="https://webehoove.github.io/otido/visual-identity/logotype/" style="color:var(--primary-sun); margin-top:0.25rem;">Logotype</a></li>
+            <li><a class="hover_underline" href="https://webehoove.github.io/otido/visual-identity//symbol/" style="color:var(--primary-sun);">Symbol</a></li>
+            <li><a class="hover_underline" href="https://webehoove.github.io/otido/visual-identity/typography/" style="color:var(--primary-sun);">Typography</a></li>
+            <li><a class="hover_underline" href="https://webehoove.github.io/otido/visual-identity/pattern/" style="color:var(--primary-sun); margin-top:1rem;">Pattern</a></li>
+            <li><a class="hover_underline" href="https://webehoove.github.io/otido/visual-identity//illustrations/" style="color:var(--primary-sun);">Illustrations</a></li>
+            <li class="title rg_tx" style="margin-top:1rem; margin-bottom:0.25rem;"><a href="https://webehoove.github.io/otido/brand-experience/" style="color:var(--primary-sun);">Brand Experience</a></li>
+            <li><a class="hover_underline" href="https://webehoove.github.io/otido/brand-experience/outdoor-signs/" style="color:var(--primary-sun);">Outdoor signs</a></li>
+            <li><a class="hover_underline" href="https://webehoove.github.io/otido/brand-experience/indoor-signs/" style="color:var(--primary-sun);">Intdoor signs</a></li>
+            <li><a class="hover_underline" href="https://webehoove.github.io/otido/brand-experience/social-media/" style="color:var(--primary-sun);">Social Media</a></li>
+            <li><a class="hover_underline" href="https://webehoove.github.io/otido/tone-of-voice/" style="color:var(--primary-sun); margin-top:1rem;">Tone of Voice</a></li>
+          </ul>
+          <hr class="block1">
+        </div>
+        <div class="col-1 off-12-small"></div>
+        <div class="col-3 col-12-small">
+          <ul class="bottommenu bd_tx">
+            <li class="title rg_tx">Adress</li>
+            <li style="margin-top:0.25rem;">Wadi El-Nil Street, next to Al-Mithaq School, Al-Qamar Tower, 2nd floor </li>
+            <li class="title rg_tx" style="margin-top:1rem;">Brand support</li>
+            <li><a class="hover_underline" style="color:var(--primary-sun); margin-top:0.25rem;" href="tel:+201273667516">+20 127 366-75-16</a></li>
+            <li style="margin-bottom:3rem;"><a class="hover_underline" style="color:var(--primary-sun);" href="mailto:webehoove@gmail.com">webehoove@gmail.com</a></li>
+          </ul>
+          <hr class="block1">
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-5 col-11-small align-left">
+          <ul class="bottommenu_hor">
+            <li class="copy bd_tx">All content OT<span class="bd_tx_logo">I</span>DO &copy; <script>document.write(Date().split(' ')[3])</script>.</li>
+          </ul>
+        </div>
+        <div class="col-6 off-12-small">
+          <ul class="bottommenu_hor">
+            <li class="copy bd_tx">Finding only the very best.</li>
+          </ul>
+        </div>
+        <div class="col-1 col-1-small">
+          <ul class="goup">
+            <li><span class="image fit"><a href="#wrapper" class="smooth-scroll"><img src="../imgs/icons/icon_arrow_up.svg" onContextMenu="return false;" alt="Наверх" /></a></span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- Scripts --> 
+
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script> 
+<script type="text/javascript" src="https://code.jquery.com/jquery-2.1.4.min.js"></script> 
+<script type="text/javascript" src="../assets/js/jquery.min.js"></script> 
+<script type="text/javascript" src="../assets/js/jquery.scrolly.min.js"></script> 
+<script type="text/javascript" src="../assets/js/browser.min.js"></script> 
+<script type="text/javascript" src="../assets/js/breakpoints.min.js"></script> 
+<script type="text/javascript" src="../assets/js/util.js"></script> 
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/smoothscroll/1.4.10/SmoothScroll.min.js" integrity="sha256-huW7yWl7tNfP7lGk46XE+Sp0nCotjzYodhVKlwaNeco=" crossorigin="anonymous"></script> 
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script> 
+<script type="text/javascript">
+SmoothScroll({
+    animationTime    : 1000,
+    stepSize         : 75,
+
+    accelerationDelta : 30,  
+    accelerationMax   : 2,   
+
+    keyboardSupport   : true,  
+    arrowScroll       : 50,
+
+    pulseAlgorithm   : true,
+    pulseScale       : 4,
+    pulseNormalize   : 1,
+
+    touchpadSupport   : true,
+})
+</script> 
+<script type="text/javascript">
+var prevScrollpos = window.pageYOffset;
+window.onscroll = function() {
+var currentScrollPos = window.pageYOffset;
+  if (prevScrollpos > currentScrollPos) {
+    document.getElementById("navbar").style.top = "0";
+  } else {
+    document.getElementById("navbar").style.top = "-120px";
+  }
+  prevScrollpos = currentScrollPos;
+}
+$(function() {
+    var header = $("#navbar");
+  
+    $(window).scroll(function() {    
+        var scroll = $(window).scrollTop();
+        if (scroll >= 120) {
+            header.addClass("scrolled");
+        } else {
+            header.removeClass("scrolled");
+        }
+    });
+  
+});
+</script> 
+<script type="text/javascript">
+  document.querySelectorAll('.wrapper_menu a').forEach(function (link) {
+    link.addEventListener('click', function () {
+      const checkbox = document.getElementById('active');
+      if (checkbox) {
+        checkbox.checked = false;
+      }
+    });
+  });
+</script>
+</body>
+</html>
