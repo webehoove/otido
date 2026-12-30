@@ -293,6 +293,9 @@ h1 a, h2 a, h3 a, h4 a, h5 a, h6 a {
 .t_color_orange {
 	color: var(--primary-orange);
 }
+.t_color_grey60 {
+	color: var(--primary-grey60);
+}
 .t_color_white {
 	color: var(--primary-white);
 }
